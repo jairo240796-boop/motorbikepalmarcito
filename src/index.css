@@ -1,0 +1,59 @@
+/* RESET BÁSICO */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #ffffff;
+  color: #000000;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* FULLCALENDAR */
+.fc {
+  background: #ffffff;
+  color: #000000;
+}
+
+.fc-scrollgrid,
+.fc-scrollgrid-section,
+.fc-timeline-body,
+.fc-timeline-slot-frame {
+  background: #ffffff;
+}
+
+/* TEXTO DE MOTOS (COLUMNA IZQUIERDA) */
+.fc-resource {
+  color: #000000 !important;
+  font-weight: 500;
+}
+
+/* CABECERAS DE FECHAS */
+.fc-col-header-cell-cushion {
+  color: #000000 !important;
+  font-weight: 600;
+}
+
+/* LÍNEA DE HOY */
+.fc-timeline-now-indicator-line {
+  background-color: red;
+}
+
+/* EVENTOS */
+.fc-event {
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* fallback SIEMPRE visible */
+.fc-event:not([style*="background-color"]) {
+  background-color: #2563eb !important; /* azul */
+}
+
